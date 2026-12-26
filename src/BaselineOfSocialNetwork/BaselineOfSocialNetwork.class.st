@@ -1,10 +1,11 @@
 Class {
-	#name : #BaselineOfSocialNetwork,
-	#superclass : #BaselineOf,
-	#category : #BaselineOfSocialNetwork
+	#name : 'BaselineOfSocialNetwork',
+	#superclass : 'BaselineOf',
+	#category : 'BaselineOfSocialNetwork',
+	#package : 'BaselineOfSocialNetwork'
 }
 
-{ #category : #baseline }
+{ #category : 'baseline' }
 BaselineOfSocialNetwork >> baseline: spec [
 	<baseline>
 
@@ -26,7 +27,7 @@ BaselineOfSocialNetwork >> baseline: spec [
 
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 BaselineOfSocialNetwork >> customProjectAttributes [
 
 	^ self isGTImage
@@ -36,9 +37,7 @@ BaselineOfSocialNetwork >> customProjectAttributes [
 	"This is just for code generation purposes. To have an effect, it needs to be on the instance-side, but that could hide problems in other baselines because DeNigrisPreferences is not guaranteed to be loaded"
 ]
 
-{ #category : #testing }
+{ #category : 'testing' }
 BaselineOfSocialNetwork >> isGTImage [
-	
-	^ RPackageOrganizer default packageNames anySatisfy: [ :pn | pn beginsWith: 'Lepiter-' ].
-	"Implementation note: used to check for GToolkit prefix, but P7 has a GToolkit-Examples package. Lepiter, OTOH, could only be loaded in a GT image"
+	^ Smalltalk globals hasClassNamed: #GtWorld
 ]

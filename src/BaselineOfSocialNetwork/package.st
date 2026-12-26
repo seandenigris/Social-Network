@@ -1,1 +1,1 @@
-Package { #name : #BaselineOfSocialNetwork }
+Package { #name : 'BaselineOfSocialNetwork' }
